@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>إضافة منتج</h1>
+
+<form method="POST" enctype="multipart/form-data">
+
+    <input type="text" name="name" placeholder="اسم المنتج">
+
+    <input type="number" name="price" placeholder="السعر">
+
+    <textarea name="description" placeholder="الوصف"></textarea>
+
+    <input type="file" name="image" accept="image/*">
+
+    <button type="submit">حفظ المنتج</button>
+
+</form>
+
+{% endblock %}

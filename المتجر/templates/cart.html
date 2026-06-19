@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>سلة الشراء</h1>
+
+{% for item in items %}
+<p>رقم المنتج: {{ item.product_id }}</p>
+{% endfor %}
+
+{% endblock %}

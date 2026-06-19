@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>المنتجات</h1>
+
+<div class="products">
+
+{% for p in products %}
+
+<div class="card">
+
+    <img src="{{ url_for('static', filename='uploads/' + p.image) }}">
+
+    <h2>{{ p.name }}</h2>
+    <p>{{ p.description }}</p>
+    <h3>{{ p.price }} جنيه</h3>
+
+    {% if p.available %}
+        <p style="color:lime">متوفر</p>
+    {% else %}
+        <p style="color:red">غير متوفر</p>
+    {% endif %}
+
+    <a class="btn" href="/product/{{ p.id }}">عرض المنتج</a>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+{% endblock %}

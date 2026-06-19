@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>تسجيل الدخول</h1>
+
+<form method="POST">
+    <input type="email" name="email" placeholder="البريد الإلكتروني">
+    <br><br>
+
+    <input type="password" name="password" placeholder="كلمة المرور">
+    <br><br>
+
+    <button type="submit">
+        دخول
+    </button>
+</form>
+
+{% endblock %}

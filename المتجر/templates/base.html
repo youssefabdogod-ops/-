@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Hokmdar Store</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+
+    <h2>🛍️ Al Hokmdar</h2>
+
+    <div>
+        <a href="/">الرئيسية</a>
+        <a href="/add-product">إضافة منتج</a>
+        <a href="/cart">السلة 🛒</a>
+        <a href="/login">دخول</a>
+        <a href="/register">حساب جديد</a>
+    </div>
+
+</nav>
+
+<hr>
+
+<!-- المحتوى -->
+<div class="container">
+    {% block content %}
+    {% endblock %}
+</div>
+
+<!-- واتساب -->
+<a href="https://wa.me/201008054289"
+   class="whatsapp"
+   target="_blank">
+   💬
+</a>
+
+<!-- JavaScript -->
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+</body>
+</html>

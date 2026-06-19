@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>إنشاء حساب</h1>
+
+<form method="POST">
+
+    <input type="text"
+           name="username"
+           placeholder="اسم المستخدم">
+
+    <br><br>
+
+    <input type="email"
+           name="email"
+           placeholder="البريد الإلكتروني">
+
+    <br><br>
+
+    <input type="password"
+           name="password"
+           placeholder="كلمة المرور">
+
+    <br><br>
+
+    <button type="submit">
+        إنشاء الحساب
+    </button>
+
+</form>
+
+{% endblock %}
